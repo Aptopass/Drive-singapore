@@ -1,0 +1,19 @@
+[
+    {
+        "question": "What does a zigzag white line near a pedestrian crossing indicate in Singapore?",
+        "options": [
+            "No parking",
+            "No stopping",
+            "No overtaking",
+            "No U-turn"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Zigzag white lines in Singapore indicate no stopping near a pedestrian crossing."
+    },
+    {
+        "question": "What is the speed limit in school zones in Singapore?",
+        "options": ["30 km/h", "40 km/h", "50 km/h", "60 km/h"],
+        "correctAnswer": 1,
+        "explanation": "The speed limit in school zones in Singapore is 40 km/h during active hours."
+    }
+]
